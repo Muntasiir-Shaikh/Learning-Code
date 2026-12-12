@@ -1,0 +1,118 @@
+Forms
+
+Forms are essential part of web application that as the primary way together user input
+
+Forms provide an effient way to create interaction and user forms
+
+input controles 
+1. input Element
+2.checkbox
+3.Radio button
+4.button
+5.Select box
+
+1.Input Element
+
+<html>
+<head>
+<script src="">
+</head>
+<form>
+First Name:
+<input type="text"><br/>
+Middle Name:
+<input type="text"><br/>
+Last Name:
+<input type="text">
+<input type="text">
+</form>
+</body>
+</html>
+
+2.Checkbox
+
+It has value true or false i selects multi value at a time
+<html>
+<head>
+<script src="">
+</head>
+<body>
+<form>
+Hobbies<br>
+Reading:<input type="Checkbox">
+writing:----                '       -------------
+watching:
+playing
+</form>
+</body>
+</html>
+
+3.Radio 
+It selects 
+
+<html>
+<head>
+<script src>
+</head>
+<body>
+<form>
+Pick a language:
+<input type="radio" ng-model="myvar" value="c">c Lang<br>c++
+<input type="radio" ng-modl="myvar" value="java">Core-Java<br>
+</
+</
+</ 
+
+4.Select box
+is drop down list  of values we can select only one value from the list
+
+<html>
+<head>
+<script src
+</head>
+<body>
+<form>
+Select a topic:
+<select ng-model="myvar">
+<option value="">
+<option value="c">c
+<option value="c++">c++
+<option value="java">Core java
+<option value="adv-java">Adv java
+</select>
+</
+</
+</
+
+Mix
+
+<html>
+<head>
+<script src
+</head>
+<body>
+<div ng-app="myapp" ng-controller="myctrl">
+<form novalidate>
+First Name:<br>
+<input type="text" ng-model="user.firstname><br>
+Last Name:<br>
+<input type="text" ng-model="user.lastname"><br>
+<button ng-click="reset()">Reset<button>
+</form>
+<p>form={{user}}</p>
+<p>master={{master}}</p>
+</div>
+<script>
+var app=angular.module('myapp',[]);
+app.controller('myctrl',function($scope)
+{
+$scope.master={first name:"ABC",lastname:"XYZ"};
+$scope.reset=function()
+{
+$scope.user=angular.copy($scope.master);
+};
+$scope.rest();
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1.0">
+        <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular.min.js"></script>
+    </head>
+    <script>
+        var app=angular.module('myapp',[]);
+        app.controller('myctrl',function($scope)
+        {
+            $scope.multinumbers=function()
+            {
+                $scope.result=$scope.p+$scope.c+$scope.m+$scope.s+$scope.e;
+                $scope.per=$scope.result/500*100;
+            };
+        });
+    </script>
+    <body ng-app="myapp">
+    <div ng-controller="myctrl">
+        <h2> Marks of 5</h2>
+        Enter Physics Marks:
+        <input type="number" ng-model="p"><br><br>
+        Enter Chemistry Marks:
+        <input type="number" ng-model="c"><br><br>
+        Enter Maths Marks:
+        <input type="number" ng-model="m"><br><br>
+        Enter Science Marks:
+        <input type="number" ng-model="s"><br><br>
+        Enter English Marks:
+        <input type="number" ng-model="e"><br><br>
+        <button ng-click="multinumbers()">  Percentage </button>
+        <h3>{{result}}</h3>
+        <h3>{{per}}</h3>
+        </div>
+    </body>    
+</html;

@@ -1,0 +1,33 @@
+<html>
+    <head>
+        <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular.min.js"></script>
+    </head>
+    <body ng-controller="todoCtrl">
+        <h2>To-do App</h2>
+        <input type="text" ng-model="task" placeholder="Enter task">
+        <button ng-click="addTask()">Add</button>
+        <ul>
+            <li ng-repeat="t in tasks track by $index">{{t}}
+                <button ng-click="removeTask($index)">X</button>
+            </li>
+        </ul>
+        <script>
+            var app = angular.module("todoApp",[]);
+            app.controller("todoCtrl",function($scope)
+            {
+                $scope.tasks=["Learn AngularJS","PracticeCoding"];
+                $scope.addTask=function()
+                {
+                    if(!$scope.task)
+                    return;
+                    $scope.tasks.push($scopetask);
+                    $scope.task="";
+                };
+                $scope.removeTask=function(index)
+                {
+                    $scope.tasks.splice(index, 1);
+                };
+            });
+        </script>
+    </body>
+</html>

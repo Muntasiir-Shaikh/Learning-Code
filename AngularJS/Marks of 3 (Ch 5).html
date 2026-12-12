@@ -1,0 +1,17 @@
+<html>
+    <head>
+        <title>Program to find Total and Percentage</title>
+        <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular.min.js"></script>
+    </head>
+    <body ng-app="">
+        <h1>Area of Circle</h1>
+        Enter marks in Physics:
+        <input type="number" ng-model="physics" placeholder="type here"><br/>
+        Enter marks in Chemistry:
+        <input type="number" ng-model="chemistry" placeholder="type here"><br/>
+        Enter marks in Maths:
+        <input type="number" ng-model="maths" placeholder="type here"><br/>
+        <h2>Total Marks :{{total=physics+chemistry+maths}}</h2>
+        <h2>percentage : {{per=total/300*100}}</h2>
+    </body>
+</html>

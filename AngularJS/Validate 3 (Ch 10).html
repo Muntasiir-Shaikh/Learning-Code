@@ -1,0 +1,35 @@
+<html>
+    <head>
+        <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular.min.js"></script>
+    </head>
+    <body>
+        <h2>Validation Example</h2>
+        <form ng-app="myApp" ng-controller="validateCtrl" name="myForm" novalidate>
+            <p>Username:<br> 
+                <input type="text" name="user" ng-model="user" required>
+                <span style="color:red" ng-show="myform.user.$dirty && myform.user.$invalid">
+                    <span ng-show="myform.user.$error.required">Username is required</span>
+                </span>
+            </p>
+            <p>Email: <br>
+                <input type="email" name="email" ng-model="email" required>
+                <span style="color:red" ng-show="myform.email.$dirty && myform.email.$invalid">
+                    <span ng-show="myform.email.$error.required">Email is required</span>
+                    <span ng-show="myform.email.$error.email>Invalid email</span>
+                </span>
+                <input type="submit" name="submit" value="Login">
+            </p>
+            <p>
+                <input type="submit" ng-disabled="myform.user.$dirty && myform.user.$invalid || myform.email.$dirty && myform.email.$invalid">
+            </p>
+        </form>
+        <script>
+            var app=angular.module("myApp",[]);
+            app.controller("myCtrl",function($scope)
+            {
+                $scope.user="Abc Xyz";
+                $scope.email="abcxyz12@gmail.com";
+            });
+        </script>
+    </body>
+</html>

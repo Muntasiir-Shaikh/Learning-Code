@@ -1,0 +1,20 @@
+<html ng-app="studentApp">
+    <head>
+        <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular.min.js"></script>
+    </head>
+    <body ng-controller="stuCtrl">
+        <h2>StudentMarks</h2>
+        Math:
+        <input type="number" ng-model="math"><br><br>
+        Science:
+        <input type="number" ng-model="sci"><br><br>
+        English:
+        <input type="number" ng-model="eng"><br><br>
+        <p>Total: {{ math + sci + eng }}</p>
+        <p>Percentage: {{ ((math+sci+eng/300)*100) }}</p>
+        <script>
+        var app=angular.module("studentApp",[]);
+        app.controller("stuCtrl",function($scope){});
+        </script>
+    </body>
+</html>

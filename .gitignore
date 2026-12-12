@@ -1,0 +1,23 @@
+# Secrets and local environment files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Generated files and dependencies
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+node_modules/
+bin/
+obj/
+dist/
+build/
+
+# Local sync log
+.git-autopush.log

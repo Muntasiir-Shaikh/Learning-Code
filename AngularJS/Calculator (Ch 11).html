@@ -1,0 +1,21 @@
+<html ng-app="calcApp">
+    <head>
+        <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular.min.js"></script>
+    </head>
+    <body ng-controller="calcCtrl">
+        <h2>Calculator</h2>
+        <input type="number" ng-model="a">
+        <input type="number" ng-model="b">
+        <p>Addition: {{ a+b }}</p>
+        <p>Subtraction: {{ a-b }}</p>
+        <p>Multiplication: {{ a*b }}</p>
+        <p>Division: {{ a/b }}</p>
+        <script>
+            var app = angular.module("calcApp",[]);
+            app.controller("calcCtrl",function($scope)
+        {
+            
+        }) 
+        </script>
+    </body>
+</html>

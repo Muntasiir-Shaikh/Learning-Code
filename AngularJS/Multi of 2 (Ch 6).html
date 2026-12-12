@@ -1,0 +1,29 @@
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1.0">
+        <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular.min.js"></script>
+    </head>
+    <script>
+        var app=angular.module('myapp',[]);
+        app.controller('myctrl',function($scope)
+        {
+            $scope.multnumbers=function()
+            {
+                $scope.result=$scope.mul1*$scope.mul2;
+            };
+        });
+    </script>
+
+    <body ng-app="myapp">
+        <div ng-controller="myctrl">
+            <h2>Multi of 2 no</h2>
+            Enter first no :
+            <input type="number" ng-model="mul1"><br><br>
+            Enter second no:
+            <input type="number" ng-model="mul2">
+            <button ng-click="multnumbers()">mul</button>
+            <h3>result:{{result}}</h3>
+        </div>
+    </body>
+</html>

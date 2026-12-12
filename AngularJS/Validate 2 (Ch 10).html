@@ -1,0 +1,15 @@
+<html>
+    <head>
+        <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular.min.js"></script>
+    </head>
+    <body>
+        <form name="myForm">
+            Enter Email_id:
+            <input type="email" name="myInput" ng-model="myInput" type="email" required>
+        </form>
+        <p>
+            The input's valid state is:
+            {{myForm.myInput.$valid}} 
+        </p>
+    </body>
+</html>

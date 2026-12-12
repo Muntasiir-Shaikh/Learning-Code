@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular.min.js"></script>
+</head>
+
+<body>
+
+<div ng-app="mainApp" ng-controller="studentController">
+
+    <table border="3">
+
+        <tr>
+            <td>Enter First Name:</td>
+            <td><input type="text" ng-model="st.fnm"></td>
+        </tr>
+
+        <tr>
+            <td>Enter Last Name:</td>
+            <td><input type="text" ng-model="st.lnm"></td>
+        </tr>
+
+        <tr>
+            <td>Name:</td>
+            <td>{{st.fullName()}}</td>
+        </tr>
+
+        <tr>
+            <td>Subjects:</td>
+            <td>
+                <table border="1">
+                    <tr>
+                        <th>Name</th>
+                        <th>Marks</th>
+                    </tr>
+
+                    <tr ng-repeat="subject in st.subjects">
+                        <td>{{ subject.name }}</td>
+                        <td>{{ subject.marks }}</td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+
+    </table>
+
+</div>
+
+<script>
+var mainApp = angular.module("mainApp", []);
+
+mainApp.controller("studentController", function($scope) {
+    $scope.st = {
+        fnm: "shivani",
+        lnm: "more",
+        fees: 500,
+        subjects: [
+            { name: "Maths", marks: 90 },
+            { name: "Physics", marks: 85 },
+            { name: "Chemistry", marks: 88 }
+        ],
+        fullName: function() {
+            return this.fnm + " " + this.lnm;
+        }
+    };
+});
+</script>
+
+</body>
+</html>

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular.min.js"></script>
+</head>
+
+<body>
+
+<div ng-app="myapp" ng-controller="myctrl">
+
+    <table border="3">
+
+        <tr>
+            <td>Enter First Name:</td>
+            <td><input type="text" ng-model="st.fnm"></td>
+        </tr>
+
+        <tr>
+            <td>Enter Last Name:</td>
+            <td><input type="text" ng-model="st.lnm"></td>
+        </tr>
+
+
+        <tr>
+            <td>Name:</td>
+            <td>{{ st.fnm + " " + st.lnm }}</td>
+        </tr>
+        
+        <tr>
+            <td>Subjects:</td>
+            <td>
+                Subject:
+                <input type="text" ng-model="newSubject.name"><br/>
+                Marks:
+                <input type="number" ng-model="newSubject.marks">
+
+                <button ng-click="addSubject()">ADD</button>
+                </td>
+                <table border="1">
+                    <tr>
+                        <th>Name</th>
+                        <th>Marks</th>
+                    </tr>
+
+                    <tr ng-repeat="subject in st.subjects">
+                        <td>{{ subject.name }}</td>
+                        <td>{{ subject.marks }}</td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+
+    </table>
+
+</div>
+
+<script>
+    var app = angular.module("myapp", []);
+
+    app.controller("myctrl", function($scope) 
+    {
+        $scope.st = {
+            fnm: "",
+            lnm: "",
+            subjects: []
+       };
+       $scope.newSubject={};
+       $scope.addSubject=function(){
+        $scope.st.subjects.push({
+            name:$scope.newSubject.name,
+            marks:$scope.newSubject.marks
+        });
+        $scope.newSubject={};
+    };
+    });
+</script>
+
+</body>
+</html>

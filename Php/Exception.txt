@@ -1,0 +1,191 @@
+Exception Handling 
+
+Exception is enexpected program that can be handled by program itself 
+Exception handling is a mechanizem to handle run time errors 
+There are two types of error 
+1.Compile time error (Syntax error)
+2.Run Time error (Logic error)
+
+Compile time error (Syntax error) that occurs because of typing mistakes 
+
+Run Time error (Logic error) are occur by logic and it creates exception which is handled by following keywords 
+
+1.Try : represent block of code that will be exception can rize 
+2.Catch : It represent block of code that will be execute when a particular exception has been occur 
+3.Thrown : This is use to throw an exception 
+4.Finally : it is use in place of catch block it is written after catch block finallyn block will be executed if exception is occur or not if you write finally block in the code it will be executed anyhow 
+
+Thrown an exception without try & catch 
+
+<html>
+<body>
+<?php
+function divide ($divident,$divisor)
+{
+if ($divisor ==0)
+{
+throw new exception ("Division by zero");
+}
+return $divident/$divisor;
+}
+echo divide (10,0);
+?>
+</body>
+</html>
+
+
+Throw an exception with try & catch
+
+<html>
+<body>
+<?php
+function divide ($divident,$divisor)
+{
+if ($divisor ==0)
+{
+throw new exception ("Division by zero");
+}
+return $divident/$divisor;
+}
+try
+{
+echo divide (10,0);
+}
+catch
+{
+echo "Error : ".$e -> getMessage();
+}
+?>
+</body>
+</html>
+
+Throw an exception with finally 
+
+<html>
+<body>
+<?php 
+function divide ($divident , $divisor)
+{
+if ($divisor == 0)
+{
+throw new exception ("Division by zero");
+}
+return $divident/$divisor;
+}
+try 
+{
+echo divide (10,0);
+}
+catch (exception $e) 
+{
+echo "Error : ".$e ->getMessage();
+}
+finally
+{
+echo "<br/>Finally block executed successfully";
+}
+?>
+</
+</
+
+Form handling / Form Validation 
+
+It is a process of validating the data. 
+Form validation is to be completed before submiting data to the data base. 
+This process is performed to prevent any error or faulty data inside into data base.
+The html form include various input filled such as : name,email,password,checkbox,radiobutton.
+This input field must be validated to ensure that user enter correct values.
+Empty filled validation this is use to check if user has added any wrong input in input field.
+Empty fn use to check the var is empty or not.
+
+Class and object 
+
+Class ia a collection of objects that combines data member and member fn together.
+Class is declare by using Class keyword.
+
+Data members are var created by the user and member fn are fn created by using fn keyword.
+To make data accessible we have to use public access specifier.
+By using public we can access from outside the class 
+
+$this keyword : 
+	In php we us $this keyword to refer class var so that local var can't replace class var 
+
+
+Wap to create class fruit having data name and color 
+
+<html>
+<body>
+<form method ="POST" action ="">
+Enter FruitName:<br>
+<input type ="text" name ="fnm"><br>
+Enter FruitColor:<br>
+<input type ="text" name ="fclr"><br>
+<input type ="submit" name ="submit" value="submit"><br>
+</form>
+<?php
+if($_POST)
+{
+class Fruit
+{
+//Class var
+public $nm;
+public $clr;
+// Local var
+function setdata ($n,$c)
+{
+$this->nm=$n;
+$this->clr=$c;
+}
+function show ()
+{
+echo "Fav Fruit is :".$this->nm;
+echo "<br>Fruit Color :".$this->clr;
+}
+}
+$f = new Fruit();
+$f ->setdata ($_POST["fnm"],$_POST["fclr"]);
+$f->show();
+}
+?>
+</
+</
+
+Wap to perform add of two no
+
+<html>
+<body>
+<form method ="POST" action ="">
+Enter first no:<br>
+<input type ="number" name ="num1"><br>
+Enter second no:<br>
+<input type ="number" name ="num2"><br>
+<input type ="submit" name ="submit" value="submit"><br>
+</form>
+<?php
+if($_POST)
+{
+class Addition
+{
+public $,$b,$c;
+function getab($n1,$n2)
+{
+$this ->a=$n1;
+$this ->b=$n2;
+}
+function calculate ()
+{
+$this->c =$this->a + $this->b;
+echo "Add of 2 no = " $this->c;
+}
+}
+$x = new Addition();
+$x -> getab($_POST["num1"],$_POST["num2"]);
+$x -> calculate();
+}
+?>
+</
+</
+
+Wap to perform multi of 3 no 
+Wap to create class student rno name percentage 
+ 

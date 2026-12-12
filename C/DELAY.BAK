@@ -1,0 +1,21 @@
+#include <stdio.h>
+#include <conio.h>
+#include <dos.h>
+#include <graphics.h>
+void main()
+{
+   int i,gd=DETECT,gm;
+   initgraph(&gd,&gm,"C:\\TC\\BGI");
+   setcolor(4);
+   for(i=0;i<=639;i++);
+   {
+      circle(i,100,20);
+      delay(100);
+      cleardevice();
+   }
+   getch();
+}
+
+
+
+

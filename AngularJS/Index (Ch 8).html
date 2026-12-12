@@ -1,0 +1,32 @@
+<html>
+    <head>
+        <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular.min.js"></script>
+    </head>
+    <body>
+        <div ng-app="myApp" ng-controller="customersCtrl">
+            <table border="1">
+                <tr>
+                    <th>Sr.No</th>
+                    <th>Names</th>
+                    <th>Country</th>
+                </tr>
+                <tr ng-repeat="x in names">
+                    <td>{{$index + 1}}</td>
+                    <td>{{x.Names}}</td>
+                    <td>{{x.Country}}</td>
+                </tr>
+            </table>
+        </div>
+        <script>
+            var app = angular.module("myApp",[]);
+            app.controller("customersCtrl",function($scope)
+            {
+                $scope.names=[
+                    {Names:"Ram",Country:"Japan"},
+                    {Names:"Sita",Country:"India"},
+                    {Names:"Uday",Country:"UK"}
+                ];
+            });
+        </script>
+    </body>
+</html>

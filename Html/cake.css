@@ -1,0 +1,9 @@
+.cake
+{
+	background:#ffffff;
+}
+.cake:after,
+.cake:before
+{
+	background:rgba(255,0,0,0.4);
+}
