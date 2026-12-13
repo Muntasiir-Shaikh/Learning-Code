@@ -27,6 +27,3 @@ arr9 = np.array([[[1.98, 2], [3, 4]], [[5, 6], [7, 8]]])
 # print("Data type: ",arr1.dtype)
 
 # print("Astype",arr9.astype('int'))
-
-# arr10 = np.
-# print("10. ",arr10)
