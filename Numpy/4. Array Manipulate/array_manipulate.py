@@ -35,3 +35,4 @@ print(np.stack((x, y)).shape)           # (2, 2, 2)
 # 4.5 spliting : one array into several (split) need equal parts, (array_split) allows unequal parts
 # ek array ko kai hisso meh todta hai (split) ke liye barabar parts chahiye (array_split) unequal bhi kar deta hai
 
+#nbv jgc kh 

@@ -1,5 +1,6 @@
 $ErrorActionPreference = 'Continue'
 Set-Location -LiteralPath $PSScriptRoot
+$env:PATH = 'C:\Program Files\Git\cmd;' + $env:PATH
 $quietSeconds = 20
 $lastSyncAttempt = [datetime]::MinValue
 $logPath = Join-Path $PSScriptRoot '.git-autopush.log'
@@ -53,3 +54,4 @@ while ($true) {
     }
     Start-Sleep -Seconds 5
 }
+
