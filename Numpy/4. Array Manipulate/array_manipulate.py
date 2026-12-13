@@ -1,7 +1,7 @@
 # 4.1 reshape : Changees the shape without changing data. Total elements must remain the same -1 lets NumPY compute the dimension
 # Data vhi rehta hai sirf shape badalta hai total elements same hona chahiye -1 dene par NumPY khud calculate karta hai.
 
-import Numpy as np 
+import numpy as np  # type: ignore[import-not-found]
 
 a= np.arange(12)
 print(a.reshape(3, 4))
