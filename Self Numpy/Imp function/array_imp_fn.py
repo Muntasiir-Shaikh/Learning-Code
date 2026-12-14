@@ -25,5 +25,5 @@ print(arr)
 
 # print(np.argmin(arr))
 
-arr [arr % 2 == 1] = - 1
-print(arr) 
+# arr [arr % 2 == 1] = - 1
+# print(arr) 
