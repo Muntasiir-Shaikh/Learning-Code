@@ -1,6 +1,9 @@
 import numpy as np
 
-dice = np.random.randint(1, 7, size = 10)
+# dice = np.random.randint(1, 7, size = 10)
+
+num_rolls = int(input("How many times should I roll the die? "))
+dice = np.random.randint(1, 7, size=num_rolls)
 
 print("Dice rolls : ", dice)
 print("Total rolls : ", len(dice))
