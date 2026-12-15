@@ -1,4 +1,11 @@
 import numpy as np
+
+scores_input = input("Enter Scores Seperated : ")
+
+scores = np.array([float(score) for score in scores_input.split()])
+
+
+
 a = np.array([78, 92, 85, 64, 90, 73, 88])
 
 print("Score : ", a)
