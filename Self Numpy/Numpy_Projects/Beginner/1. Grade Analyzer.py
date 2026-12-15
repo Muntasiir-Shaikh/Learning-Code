@@ -24,3 +24,26 @@ import numpy as np
 #     print("Lowest:", np.min(scores))
 #     print(f"At or above {target}:", scores[scores >= target])
 #     print(f"Number at or above {target}:", np.sum(scores >= target))
+
+
+scores_text = input("Enter scores separated by spaces: ")
+scores = np.array([float(score) for score in scores_text.split()])
+
+if scores.size == 0:
+    print("Please enter at least one score.")
+else:
+    average = np.mean(scores)
+
+    if average >= 90:
+        letter = "A"
+    elif average >= 80:
+        letter = "B"
+    elif average >= 70:
+        letter = "C"
+    elif average >= 60:
+        letter = "D"
+    else:
+        letter = "F"
+
+    print("Average:", average)
+    print("Class letter grade:", letter)
