@@ -48,20 +48,3 @@ a1 = np.arange(10000000, dtype = np.int8)
 # print(sys.getsizeof(a1)) # 10000112
 
 
-# Advanced Indexing
-
-# Numpy
-a = np.arange(12).reshape(4, 3)
-print(a)
-
-# print(a[1,2]) # 5
-
-# print(a[1:3,1:3]) # [[4 5] , [7 8]]
-
-# Fancy Indexing
-
-
-
-
-# Convenience
-
