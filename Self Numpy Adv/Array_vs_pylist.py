@@ -40,12 +40,12 @@ a1 = [i for i in range(1000000)]
 
 import sys
 
-print(sys.getsizeof(a1))
+print(sys.getsizeof(a1)) # 8448728
 
 # Numpy
 
-a1 = np.arange(1000000, dtype = np.int8)
-print(sys.getsizeof(a1))
+a1 = np.arange(10000000, dtype = np.int8)
+print(sys.getsizeof(a1)) # 10000112
 
 # Convenience
 
