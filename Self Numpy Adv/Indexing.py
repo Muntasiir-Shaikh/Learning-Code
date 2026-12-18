@@ -24,3 +24,22 @@ b = np.arange(24).reshape(6, 4)
 
 # Boolean Indexing
 
+c = np.random.randint(1,100,24).reshape(6, 4)
+# print(c)
+
+# print(c > 50) # Grater then 50 condition and answer in T/F
+
+# print(c[c > 50]) # Getting No
+
+# print(c % 2 == 0) # T/F
+
+# print(c[c % 2 == 0]) # No
+
+# print((c > 50) & (c % 2 == 0))
+
+# print(c [ (c > 50) & (c % 2 == 0)])
+
+# print(c [ ~ (c % 7 == 0)]) 
+            #OR
+# print(c [ (c % 7 != 0)])
+
