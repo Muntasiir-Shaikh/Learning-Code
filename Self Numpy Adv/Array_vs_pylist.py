@@ -44,8 +44,8 @@ print(sys.getsizeof(a1))
 
 # Numpy
 
-b1 = np.array([i for i in range(1000000)], dtype = np.int32)
-print(sys.getsizeof(b1))
+a1 = np.arange(1000000, dtype = np.int8)
+print(sys.getsizeof(a1))
 
 # Convenience
 
