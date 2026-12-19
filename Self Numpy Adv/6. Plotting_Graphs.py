@@ -26,3 +26,17 @@ y = np.sin(x)
 plt.show()
 
 # 4. y = xlog(x)
+
+x = np.linspace(-10, 10, 100)
+y = x * np.log(x)
+
+# plt.plot(x, y)
+plt.show()
+
+# 5. sigmoid
+
+x = np.linspace(-10, 10, 100)
+y = 1/(1 + np.exp(-x))
+
+# plt.plot(x, y)
+plt.show()
