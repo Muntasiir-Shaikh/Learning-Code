@@ -16,3 +16,26 @@ b = np.random.randint(1, 100, 24).reshape(6, 4)
 # print("2. ",np.sort(b, axis=0))
 
 # 2. Append :- Add a value at the end of an array 
+
+a = np.random.randint(1, 100, 15)
+b = np.random.randint(1, 100, 24).reshape(6, 4)
+
+# print(np.append(a, 200))
+# print(np.append(b, np.ones((b.shape[0], 1)), axis = 1))
+
+#  3. Concatenate :- function concatenate a sequence of array alond an existing array
+
+a = np.arange(6).reshape(2, 3)
+b = np.arange(6, 12).reshape(2, 3)
+
+# print(a)
+# print(b)
+
+# print(np.concatenate((a, b), axis = 0))
+# print(np.concatenate((a, b), axis = 1))
+
+# 4. Unique :- from unique we can get unique value of array given as parameters
+
+a = np.array([1, 1, 2, 3 ,3, 4 ,4, 5 ,5, 6, 6,])
+# print(np.unique(a))
+
