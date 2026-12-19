@@ -25,17 +25,19 @@ b = np.random.randint(1, 100, 24).reshape(6, 4)
 
 #  3. Concatenate :- function concatenate a sequence of array alond an existing array
 
-a = np.arange(6).reshape(2, 3)
-b = np.arange(6, 12).reshape(2, 3)
+c = np.arange(6).reshape(2, 3)
+d = np.arange(6, 12).reshape(2, 3)
 
-# print(a)
-# print(b)
+# print(c)
+# print(d)
 
-# print(np.concatenate((a, b), axis = 0))
-# print(np.concatenate((a, b), axis = 1))
+# print(np.concatenate((c, d), axis = 0))
+# print(np.concatenate((c, d), axis = 1))
 
 # 4. Unique :- from unique we can get unique value of array given as parameters
 
-a = np.array([1, 1, 2, 3 ,3, 4 ,4, 5 ,5, 6, 6,])
-# print(np.unique(a))
+e = np.array([1, 1, 2, 3 ,3, 4 ,4, 5 ,5, 6, 6,])
+# print(np.unique(e))
+
+# 5. expand_dims :- from this we can expand dimensions
 
