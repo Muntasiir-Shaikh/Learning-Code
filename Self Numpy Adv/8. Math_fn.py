@@ -1,4 +1,12 @@
 
+import numpy as np 
+
+a = np.random.randint(1, 100, 15)
+print(a)
+
+b = np.random.randint(1, 100, 24).reshape(6, 4)
+print(b)
+
 # 7. Cumsum :- It adds last no to new no 
 # eg :- 1 = 10 , 2 = 2 = 12 + 3 + 4  and so on 
 
