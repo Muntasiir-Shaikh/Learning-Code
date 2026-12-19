@@ -13,10 +13,28 @@ a = np.arange(10)
 # print(np.sin(a))
 
 # Sigmoid
+# 2. 
 def sigmoid(array):
     return 1/(1 + np.exp(-(array)))
 
 a = np.arange(100)
 
 # print(sigmoid(a))
+
+# Mean squared error 
+# 3 .
+actual = np.random.randint(1, 50, 25)
+predicted = np.random.randint(1, 50, 25)
+
+# print("1 : ", actual)
+# print("2 : ",predicted)
+
+# 4. 
+def mse(actual, predicted):
+    return np.mean((actual - predicted)**2)
+
+# print((actual - predicted)**2)
+# print(mse(actual, predicted))
+
+# Binary cross entropy
 
