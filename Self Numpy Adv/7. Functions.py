@@ -42,5 +42,16 @@ e = np.array([1, 1, 2, 3 ,3, 4 ,4, 5 ,5, 6, 6,])
 # 5. expand_dims :- from this we can expand dimensions
 
 print(a)                             #.shape)
-print(np.expand_dims(a, axis = 0))   #.shape)
+# print(np.expand_dims(a, axis = 0))   #.shape)
 
+# print(np.expand_dims(a, axis = 1).shape)
+
+# 5. Where :- it shows the index where the condition is satisfied 
+
+# print(np.where(a > 50))
+
+# print(np.where(condition, true, false))
+
+# print(np.where(a > 50 , 0, a))
+
+print(np.where(a % 2 == 0, 0, a))
