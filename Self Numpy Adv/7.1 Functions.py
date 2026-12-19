@@ -26,6 +26,7 @@ items = [10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
 
 # 9. Put :- It replace specific value with given value of p_array
 
-# np.put(a, [0, 1], [100, 200])
+np.put(a, [0, 1], [100, 200])
 # print(a)
 
+print(np.delete(a, 0))
