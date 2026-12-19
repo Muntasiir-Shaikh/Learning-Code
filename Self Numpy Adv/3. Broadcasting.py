@@ -39,7 +39,23 @@ b = np.arange(3).reshape(1, 3)
 a = np.arange(12).reshape(4,3)
 b = np.arange(3)
 
-print(a)
-print(b)
+# print(a)
+# print(b)
 
-print(a + b)
+# print(a + b)
+
+
+x = np.arange(12).reshape(3, 4)
+y = np.arange(3)
+
+# print(x)
+# print(y)
+
+# print(x + y)
+
+
+a1 = np.arange(3).reshape(1, 3)
+b1 = np.arange(3).reshape(3, 1)
+
+# print(a1 + b1)
+
