@@ -5,12 +5,12 @@ import numpy as np
 # 1. 
 a = np.arange(10)
 
-# print(a)
+print(a)
 
-# print(np.sum(a))
+print(np.sum(a))
 
 # Trignometry's sin 
-# print(np.sin(a))
+print(np.sin(a))
 
 # Sigmoid
 # 2. 
@@ -19,22 +19,22 @@ def sigmoid(array):
 
 a = np.arange(100)
 
-# print(sigmoid(a))
+print(sigmoid(a))
 
 # Mean squared error 
 # 3 .
 actual = np.random.randint(1, 50, 25)
 predicted = np.random.randint(1, 50, 25)
 
-# print("1 : ", actual)
-# print("2 : ",predicted)
+print("1 : ", actual)
+print("2 : ",predicted)
 
 # 4. 
 def mse(actual, predicted):
     return np.mean((actual - predicted)**2)
 
-# print((actual - predicted)**2)
-# print(mse(actual, predicted))
+print((actual - predicted)**2)
+print(mse(actual, predicted))
 
 # Binary cross entropy
 
