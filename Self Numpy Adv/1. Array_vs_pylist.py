@@ -13,7 +13,8 @@ import time
 start = time.time()
 for i in range(len(a)):
     c.append(a[i] + b[i])
-# print("Python",time.time()-start)
+
+print("Python",time.time()-start)
 
 # NumPY 
 # 1. Numpy uses a c type array means static array which size is fixed.
@@ -26,7 +27,7 @@ y = np.arange(1000000,2000000)
 
 start = time.time()
 z = x + y
-# print("Numpy",time.time()-start)
+print("Numpy",time.time()-start)
 
 # print(0.5412383079528809 / 0.008994579315185547)
 
@@ -40,11 +41,11 @@ a1 = [i for i in range(1000000)]
 
 import sys
 
-# print(sys.getsizeof(a1)) # 8448728
+print(sys.getsizeof(a1)) # 8448728
 
 # Numpy
 
 a1 = np.arange(10000000, dtype = np.int8)
-# print(sys.getsizeof(a1)) # 10000112
+print(sys.getsizeof(a1)) # 10000112
 
 

@@ -9,7 +9,7 @@ a = np.random.randint(1, 100, 15)
 # print(np.sort(a)[::-1])        # Descending 
 
 b = np.random.randint(1, 100, 24).reshape(6, 4)
-print(b)
+# print(b)
 
 # print("1. ",np.sort(b))
 
@@ -75,4 +75,21 @@ e = np.array([1, 1, 2, 3 ,3, 4 ,4, 5 ,5, 6, 6,])
 
 # Cumprod :- 
 
+# print(np.cumprod(a))
 
+# print(np.cumprod(b, axis = 1))
+
+# 8. Percentile :- It compare the nth percentile of the given array 
+
+# print(np.percentile(a, 50))
+
+# 9. Histogram :- it is a frequency chart 
+
+# print(np.histogram(a, bins = [0, 50, 100]))
+
+# 10. corrcoef :- Correlation coefficients
+
+salary = np.array([200000, 150000, 80000, 100000, 250000])
+exp = np.array([4, 3, 1, 2, 6])
+
+# print(np.corrcoef(exp)) 
