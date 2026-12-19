@@ -41,3 +41,6 @@ e = np.array([1, 1, 2, 3 ,3, 4 ,4, 5 ,5, 6, 6,])
 
 # 5. expand_dims :- from this we can expand dimensions
 
+print(a)                             #.shape)
+print(np.expand_dims(a, axis = 0))   #.shape)
+
