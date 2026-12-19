@@ -9,7 +9,7 @@ a = np.random.randint(1, 100, 15)
 # print(np.sort(a)[::-1])        # Descending 
 
 b = np.random.randint(1, 100, 24).reshape(6, 4)
-# print(b)
+print(b)
 
 # print("1. ",np.sort(b))
 
@@ -41,7 +41,7 @@ e = np.array([1, 1, 2, 3 ,3, 4 ,4, 5 ,5, 6, 6,])
 
 # 5. expand_dims :- from this we can expand dimensions
 
-print(a)                             #.shape)
+# print(a)                             #.shape)
 # print(np.expand_dims(a, axis = 0))   #.shape)
 
 # print(np.expand_dims(a, axis = 1).shape)
@@ -54,4 +54,25 @@ print(a)                             #.shape)
 
 # print(np.where(a > 50 , 0, a))
 
-print(np.where(a % 2 == 0, 0, a))
+# print(np.where(a % 2 == 0, 0, a))
+
+# 6. Argmax :- it gives the max array elements position 
+
+# print(np.argmax(a)) 
+
+# print(np.argmax(b, axis = 0))
+
+# Argmin :-
+
+# print(np.argmin(a))
+
+# 7. Cumsum :- It adds last no to new no 
+# eg :- 1 = 10 , 2 = 2 = 12 + 3 + 4  and so on 
+
+# print(np.cumsum(a))
+
+# print(np.cumsum(b, axis = 1))
+
+# Cumprod :- 
+
+
