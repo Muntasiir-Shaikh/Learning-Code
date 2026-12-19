@@ -29,4 +29,6 @@ items = [10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
 np.put(a, [0, 1], [100, 200])
 # print(a)
 
+# 10. Delete 
+
 print(np.delete(a, 0))
