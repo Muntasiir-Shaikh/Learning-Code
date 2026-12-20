@@ -31,4 +31,4 @@ np.put(a, [0, 1], [100, 200])
 
 # 10. Delete 
 
-# print(np.delete(a, 0))
+print(np.delete(a, 0))
