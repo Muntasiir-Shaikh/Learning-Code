@@ -22,4 +22,4 @@ print(np.setxor1d(a, b)) # [1 2 6 7]
 
 # 5. inid
 
-print(np.in1d(a, 1))
+print(np.in1(a, 1))
