@@ -33,7 +33,6 @@ print(a)
 
 print(np.delete(a, 0))
 
-
 # 11. Clip 
 
 print(a)
