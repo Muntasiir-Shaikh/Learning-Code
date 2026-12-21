@@ -15,3 +15,8 @@ print(np.intersect1d(a, b))
 
 print(np.setdiff1d(a, b)) # [1 2]
 print(np.setdiff1d(b, a)) # [6 7]
+
+# 4. setXor1d 
+
+print(np.setxor1d(a, b)) # [1 2 6 7]
+
