@@ -3,7 +3,7 @@
 import numpy as np
 
 a = np.random.randint(1, 100, 24)
-print(a)
+# print(a)
 
 b = np.random.randint(1, 100, 24).reshape(6, 4)
 # print(b)
@@ -31,4 +31,11 @@ np.put(a, [0, 1], [100, 200])
 
 # 10. Delete 
 
-print(np.delete(a, 0))
+# print(np.delete(a, 0))
+
+
+# 11. Clip 
+
+# print(a)
+
+print(np.clip(a, a_min=25, a_max=75))
