@@ -20,3 +20,6 @@ print(np.setdiff1d(b, a)) # [6 7]
 
 print(np.setxor1d(a, b)) # [1 2 6 7]
 
+# 5. inid
+
+print(np.in1d(a, 1))
