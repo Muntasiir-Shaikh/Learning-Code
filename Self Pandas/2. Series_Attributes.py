@@ -10,31 +10,34 @@ marks = {
 }
 marks_series = pd.Series(marks, name = 'Marks')
 
-# Size 
+# # Size 
 
-print(marks_series.size)
+# print(marks_series.size)
 
-# Dtype
+# # Dtype
 
-print(marks_series.dtype)
+# print(marks_series.dtype)
 
-# Name 
+# # Name 
 
-print(marks_series.name)
+# print(marks_series.name)
 
-# Is_unique
+# # Is_unique
 
-print(marks_series.is_unique) #True 
-print(pd.Series([1, 1, 2, 3, 5]).is_unique) 
+# print(marks_series.is_unique) #True 
+# print(pd.Series([1, 1, 2, 3, 5]).is_unique) 
 
-# Index
+# # Index
 
-print(marks_series.index)
+# print(marks_series.index)
 
-# Values
+# # Values
 
-print(marks_series.values)
-print(type(marks_series.values))
+# print(marks_series.values)
+# print(type(marks_series.values))
 
 # 4. Read_csv
+
+df = pd.read_csv('Pandas/employee_dataset.csv', index_col = 'Emp_ID', squeeze = True)
+print(df)
 
