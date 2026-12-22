@@ -1,0 +1,15 @@
+# 5. Seiries method 
+
+import pandas as pd
+import numpy as np
+
+marks = {
+    'physics' : 73,
+    'chemistry' : 91,
+    'math ' : 82
+}
+marks_series = pd.Series(marks, name = 'Marks')
+
+
+# Head & Tail
+
