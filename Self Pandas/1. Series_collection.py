@@ -6,5 +6,16 @@
 import numpy as np  
 import pandas as pd
 
-# Seriers from Lists
+# 1. Seriers from Lists
 
+# String
+
+country = ['Luxumberg', 'U.S.A', 'Germany', 'Dubai', 'India']
+
+print(pd.Series(country))
+
+# Integeres
+
+runs = [32, 64, 43, 55, 12]
+
+print(pd.Series(runs))
