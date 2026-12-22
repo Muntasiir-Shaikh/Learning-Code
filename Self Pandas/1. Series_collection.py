@@ -33,3 +33,13 @@ marks = pd.Series(marks, index = subjects, name = 'Marks')
 
 print(marks)
 
+# 2. Series from Dictionary 
+
+marks = {
+    'physics' : 73,
+    'chemistry' : 91,
+    'math ' : 82
+}
+
+marks_series = pd.Series(marks, name = 'Marks')
+print(marks_series)
