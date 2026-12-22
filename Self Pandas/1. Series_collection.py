@@ -19,3 +19,17 @@ print(pd.Series(country))
 runs = [32, 64, 43, 55, 12]
 
 print(pd.Series(runs))
+
+# Custom Index
+
+marks = [73, 91, 82]
+subjects = ['Physics', 'Chemistry', 'Maths']
+
+print(pd.Series(marks, index = subjects))
+
+# setting a name 
+
+marks = pd.Series(marks, index = subjects, name = 'Marks')
+
+print(marks)
+
