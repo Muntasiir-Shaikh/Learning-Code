@@ -13,4 +13,9 @@ marks_series = pd.Series(marks, name = 'Marks')
 
 # Head & Tail
 
-print(('Emp.csv').head())
+# print(('Emp.csv').head())
+
+df = pd.read_csv('Emp.csv')
+
+print(df.head())
+
