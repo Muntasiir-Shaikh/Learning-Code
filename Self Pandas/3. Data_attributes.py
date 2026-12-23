@@ -19,3 +19,4 @@ df = pd.read_csv('Emp.csv')
 
 print(df.head())
 
+print(df.tail())
