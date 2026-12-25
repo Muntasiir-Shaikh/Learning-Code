@@ -6,6 +6,7 @@ df = pd.DataFrame({
 })
 
 print(df.count())
+
 print(df.isnull().sum())
 
 # DataFrame mein total 3 rows hain lekin marks ka count 2 aa raha hai 
