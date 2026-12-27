@@ -10,13 +10,13 @@ vk = pd.read_csv('kohli_ipl.csv')
 
 subs = pd.read_csv('subs.csv')
 
-# print(vk.runs.count())
+print(vk.runs.count())
 
 # Sum -> Product 
 
-# print(subs.sum())
+print(subs.sum())
 
-# print(subs.product())
+print(subs.product())
 
 # Statitics 
 
@@ -39,3 +39,17 @@ print("4. ",subs.std())
 # Var
 
 print("5. ",vk.var())
+
+# Min
+
+print(subs.min())
+
+# Max
+
+print(subs.max())
+
+# describe
+
+print(vk.runs.describe())
+
+print(subs.describe())
