@@ -27,4 +27,6 @@ df = pd.read_csv('bollywood.csv')
 
 # Sample
 
-print(df.sample(5))
+# print(df.movie.sample(5))
+
+print(df.lead.value_counts())
