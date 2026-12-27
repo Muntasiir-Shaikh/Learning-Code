@@ -15,18 +15,36 @@ marks_series = pd.Series(marks, name = 'Marks')
 
 # print(('Emp.csv').head())
 
-df = pd.read_csv('bollywood.csv')
+movies = pd.read_csv('bollywood.csv')
 
-# print(df.head())
+vk = pd.read_csv('kohli_ipl.csv')
 
-# print(df.tail())
 
-# print(df.head(3))
+# print(movies.head())
 
-# print(df.tail(6))
+# print(movies.tail())
+
+# print(movies.head(3))
+
+# print(movies.tail(6))
 
 # Sample
 
-# print(df.movie.sample(5))
+# print(movies.sample(5))
 
-print(df.lead.value_counts())
+# Value_counts
+
+# print(movies.lead.value_counts())
+
+# Sort_values
+
+# print(vk.runs.sort_values())
+
+# print(vk.runs.sort_values(ascending = False))
+
+# print(vk.runs.sort_values(ascending = False).head(1))   #127 , 113
+
+# print(vk.runs.sort_values(ascending = False).head(1).values) # [113]
+
+# print(vk.runs.sort_values(ascending = False).head(1).values[0]) # 113
+
