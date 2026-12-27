@@ -15,8 +15,12 @@ marks_series = pd.Series(marks, name = 'Marks')
 
 # print(('Emp.csv').head())
 
-df = pd.read_csv('Emp.csv')
+df = pd.read_csv('bollywood.csv')
 
-print(df.head())
+# print(df.head())
 
-print(df.tail())
+# print(df.tail())
+
+print(df.head(3))
+
+print(df.tail(6))
