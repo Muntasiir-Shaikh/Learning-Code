@@ -21,6 +21,10 @@ df = pd.read_csv('bollywood.csv')
 
 # print(df.tail())
 
-print(df.head(3))
+# print(df.head(3))
 
-print(df.tail(6))
+# print(df.tail(6))
+
+# Sample
+
+print(df.sample(5))
