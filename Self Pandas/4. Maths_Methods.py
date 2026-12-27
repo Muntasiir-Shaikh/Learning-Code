@@ -2,13 +2,13 @@
 
 import pandas as pd 
 
-# count 
-
 movies = pd.read_csv('bollywood.csv')
 
 vk = pd.read_csv('kohli_ipl.csv')
 
 subs = pd.read_csv('subs.csv')
+
+# count 
 
 print(vk.runs.count())
 
@@ -18,7 +18,7 @@ print(subs.sum())
 
 print(subs.product())
 
-# Statitics 
+# 7. Statitics 
 
 # Mean
 
