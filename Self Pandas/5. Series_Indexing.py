@@ -4,5 +4,8 @@ import pandas as pd
 
 # Integer indexing
 
-x = pd.series([12, 13, 14, 35, 46, 57, 58, 79, 9])
+x = pd.Series([12, 13, 14, 35, 46, 57, 58, 79, 9])
+
+print(x[0]) # 12
+print(x[1]) # 13
 
