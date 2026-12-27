@@ -17,5 +17,3 @@ subs = pd.read_csv('subs.csv')
 # print(subs.sum())
 
 # print(subs.product())
-
-print(subs..sort_values(ascending = False))

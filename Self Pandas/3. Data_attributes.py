@@ -3,17 +3,9 @@
 import pandas as pd
 import numpy as np
 
-marks = {
-    'physics' : 73,
-    'chemistry' : 91,
-    'math ' : 82
-}
-marks_series = pd.Series(marks, name = 'Marks')
-
-
 # Head & Tail
 
-print(('Emp.csv').head())
+# print(('Emp.csv').head())
 
 movies = pd.read_csv('bollywood.csv')
 
