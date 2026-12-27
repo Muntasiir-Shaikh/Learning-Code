@@ -17,3 +17,25 @@ subs = pd.read_csv('subs.csv')
 # print(subs.sum())
 
 # print(subs.product())
+
+# Statitics 
+
+# Mean
+
+print("1. ",subs.mean())
+
+# Median
+
+print("2. ",vk.median())
+
+# Mode 
+
+print("3. ",movies.mode())
+
+# Std
+
+print("4. ",subs.std())
+
+# Var
+
+print("5. ",vk.var())
