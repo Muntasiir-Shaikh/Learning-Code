@@ -2,6 +2,13 @@
 
 import pandas as pd
 
+movies = pd.read_csv('bollywood.csv')
+
+vk = pd.read_csv('kohli_ipl.csv')
+
+subs = pd.read_csv('subs.csv')
+
+
 # Integer indexing
 
 x = pd.Series([12, 13, 14, 35, 46, 57, 58, 79, 9])
