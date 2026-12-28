@@ -1,3 +1,5 @@
+                    # Pending
+
 # 8. Series_Indexing
 
 import pandas as pd
@@ -20,3 +22,4 @@ print(x[1]) # 13
 
 print(x[-1]) # Don't Work 
 
+print(movies.leads[0])
