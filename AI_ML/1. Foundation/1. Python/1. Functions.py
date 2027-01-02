@@ -116,3 +116,16 @@ def converter(usd):
     print(usd, "USD = ", inr, "INR")
 
 converter(100)
+
+# 6.
+def even_odd(n):
+    if n % 2 == 0:
+        print(n, "is even")
+    else:
+        print(n, "is odd")
+
+even_odd(10)
+even_odd(15)
+
+# Recursion :- When a fn calls itself repeatedly
+
