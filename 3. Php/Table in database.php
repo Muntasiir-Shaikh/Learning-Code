@@ -18,17 +18,22 @@
                     $age = $_POST['age'];
                     $result = mysqli_query ($conn , "SELECT * FROM student WHERE age = $age");
                     echo "<table border = '1'>";
-                    <tr>
-                        <th>ID</th>
-                        <th>Name</th>
-                        <th>Email</th>
-                        <th>Age</th>
-                    </tr>
+                    echo "<tr>";
+                    echo "<th>ID</th>";
+                    echo "<th>Name</th>";
+                    echo "<th>Email</th>";
+                    echo "<th>Age</th>";
+                    echo "</tr>";
                     while ($row = mysqli_fetch_assoc($result))
                         {
                             echo "<tr>";
-                            <td>d</td>
-                        }                    
+                            echo "<td>".$row['id']."</td>";
+                            echo "<td>".$row['name']."</td>";
+                            echo "<td>".$row['email']."</td>";
+                            echo "<td>".$row['age']."</td>";
+                            echo "</tr>";
+                        }
+                    echo "</table>";
                 }
         ?>
     </body>
