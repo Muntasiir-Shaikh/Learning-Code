@@ -17,6 +17,16 @@ sum = a + b
 
 # Creating a Function to Avoid Repetition
 
+# Function defination
+def sample(a, b): # parameter
+    return a + b
+
+sum = sample(1, 2) # function call; arguments
+print(sum) 
+
+
+
+
 # 1. 
 def calsum1(a, b):
     return a + b
